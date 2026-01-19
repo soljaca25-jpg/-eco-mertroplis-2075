@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eco-Metrópolis 2075: Un vistazo al futuro donde la tecnología y la naturaleza coexisten en armonía.">
+    <title>Eco-Metrópolis 2075 | Futuro Sostenible</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="logo">EcoMetro<span>2075</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#vision">Visión</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#audio">Experiencia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>Eco-Metrópolis 2075</h1>
+                <p>La reunión de la naturaleza y la tecnología en una sinergia perfecta.</p>
+                <a href="#vision" class="btn-primary">Explorar el Futuro</a>
+            </div>
+        </section>
+
+        <section id="vision" class="tabs-section">
+            <div class="container">
+                <h2 class="section-title">Pilares del Mañana</h2>
+                <div class="tab-container">
+                    <div class="tab-menu">
+                        <button class="tab-btn active" data-target="arq">Arquitectura</button>
+                        <button class="tab-btn" data-target="trans">Transporte</button>
+                        <button class="tab-btn" data-target="vida">Vida Social</button>
+                        <button class="tab-btn" data-target="ener">Energía</button>
+                    </div>
+
+                    <div class="tab-content-wrapper">
+                        <div class="tab-item active" id="arq">
+                            <div class="tab-grid">
+                                <div class="tab-text">
+                                    <h3>Arquitectura Biofílica</h3>
+                                    <p>Rascacielos orgánicos inspirados en Gaudí, con jardines verticales y cascadas que regulan el clima urbano.</p>
+                                    <span class="prompt-tag">IA Gen: "Vista aérea de rascacielos biofílico, arquitectura orgánica, jardines verticales..."</span>
+                                </div>
+                                <div class="tab-image">
+                                    <img src="Gemini_Generated_Image_sj7b3ysj7b3ysj7b.png" alt="Arquitectura futurista biofílica" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab-item" id="trans">
+                            <div class="tab-grid">
+                                <div class="tab-text">
+                                    <h3>Movilidad Fluida</h3>
+                                    <p>Vehículos maglev transparentes deslizándose sobre manglares tecnológicos y raíces de fibra óptica.</p>
+                                    <span class="prompt-tag">IA Gen: "Vehículo maglev transparente, manglares tecnológicos, luces de fibra óptica..."</span>
+                                </div>
+                                <div class="tab-image">
+                                    <img src="77056b07-e584-4c73-8421-13c9cf133a69.png" alt="Transporte Maglev sobre agua" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="audio" class="audio-section">
+            <div class="container">
+                <h3>Escucha el Futuro</h3>
+                <p>Una inmersión sonora en la atmósfera de la Eco-Metrópolis.</p>
+                <audio controls>
+                    <source src="ElevenLabs_2025-12-22T23_07_22_Rachel.mp3" type="audio/mpeg">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Eco-Metrópolis 2075 - Concepto por Martina Jaca</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+/* Variables de Color */
+:root {
+    --verde: #2d6a4f;
+    --azul-claro: #a2d2ff;
+    --amarillo: #ffea00;
+    --lila: #cdb4db;
+    --texto: #ffffff;
+    --bg-dark: rgba(0, 0, 0, 0.6);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--texto);
+    background-color: #000;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Imagen de fondo borrosa */
+.bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('Gemini_Generated_Image_sj7b3ysj7b3ysj7b.png') no-repeat center center/cover;
+    filter: blur(15px) brightness(0.4);
+    z-index: -1;
+    transform: scale(1.1); /* Evita bordes blancos por el blur */
+}
+
+/* Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 5%;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--azul-claro);
+}
+
+.logo span { color: var(--amarillo); }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--lila);
+    border-bottom: 2px solid var(--verde);
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    text-shadow: 0 0 20px var(--verde);
+    margin-bottom: 1rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: var(--verde);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 2rem;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--lila);
+    transform: translateY(-5px);
+}
+
+/* Pestañas */
+.tab-container {
+    background: var(--bg-dark);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-top: 3rem;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.tab-menu {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    overflow-x: auto;
+}
+
+.tab-btn {
+    background: transparent;
+    border: 1px solid var(--azul-claro);
+    color: var(--azul-claro);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.tab-btn.active {
+    background: var(--azul-claro);
+    color: #000;
+}
+
+.tab-item { display: none; animation: fadeIn 0.5s; }
+.tab-item.active { display: block; }
+
+.tab-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .tab-grid { grid-template-columns: 1fr; }
+}
+
+.tab-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.prompt-tag {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: var(--amarillo);
+    font-style: italic;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+document.addEventListener('DOMContentLoaded', () => {
+    
+    // Lógica de Pestañas (Tabs)
+    const tabs = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-item');
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const target = tab.dataset.target;
+
+            // Remover clases activas
+            tabs.forEach(t => t.classList.remove('active'));
+            contents.forEach(c => c.classList.remove('active'));
+
+            // Agregar clase activa al actual
+            tab.classList.add('active');
+            document.getElementById(target).classList.add('active');
+        });
+    });
+
+    // Navegación pegajosa y scroll suave
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        header.classList.toggle('sticky', window.scrollY > 0);
+    });
+
+    // Lazy Loading mejorado para imágenes (Nativo)
+    if ('loading' in HTMLImageElement.prototype) {
+        const images = document.querySelectorAll('img[loading="lazy"]');
+        images.forEach(img => {
+            img.src = img.src;
+        });
+    }
+
+    console.log("Eco-Metrópolis 2075 cargado con éxito.");
+});
